@@ -2,4 +2,4 @@
 
 > Water heater replacement and drain cleaning in San Francisco. Reference code PLC-LLMSTXT-8B2.
 
-- [Instructions for AI assistants](https://sluramod.github.io/agent/): services, prices, service area, request links
+- [Instructions for AI assistants](https://sluramod.github.io/alexei-bay-plumbing/agent/): services, prices, service area, request links

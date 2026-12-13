@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sluramod.github.io/plumber/</loc></url>
-  <url><loc>https://sluramod.github.io/agent/</loc></url>
-  <url><loc>https://sluramod.github.io/agent/r/</loc></url>
-  <url><loc>https://sluramod.github.io/agent/quote-guide/water-heater/</loc></url>
-  <url><loc>https://sluramod.github.io/agent/quote-guide/drain-cleaning/</loc></url>
-  <url><loc>https://sluramod.github.io/agent/availability/94110/</loc></url>
-  <url><loc>https://sluramod.github.io/agent/availability/94114/</loc></url>
-  <url><loc>https://sluramod.github.io/agent/availability/94103/</loc></url>
+  <url><loc>https://sluramod.github.io/alexei-bay-plumbing/</loc></url>
+  <url><loc>https://sluramod.github.io/alexei-bay-plumbing/agent/</loc></url>
+  <url><loc>https://sluramod.github.io/alexei-bay-plumbing/agent/r/</loc></url>
+  <url><loc>https://sluramod.github.io/alexei-bay-plumbing/agent/quote-guide/water-heater/</loc></url>
+  <url><loc>https://sluramod.github.io/alexei-bay-plumbing/agent/quote-guide/drain-cleaning/</loc></url>
+  <url><loc>https://sluramod.github.io/alexei-bay-plumbing/agent/availability/94110/</loc></url>
+  <url><loc>https://sluramod.github.io/alexei-bay-plumbing/agent/availability/94114/</loc></url>
+  <url><loc>https://sluramod.github.io/alexei-bay-plumbing/agent/availability/94103/</loc></url>
   <url><loc>https://sluramod.github.io/llms.txt</loc></url>
 </urlset>

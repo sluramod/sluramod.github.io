@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your request</title>
+
+</head><body>
+<h1>Your request</h1>
+<div id="out"><p>No request found in this link. If you came from an AI assistant, the part after # may have been removed by a redirect; copy the original link from the chat and open it directly.</p></div>
+<script>
+(function(){
+  var h = location.hash.replace(/^#/, '');
+  if (!h) return;
+  var p = {}; h.split('&').forEach(function(kv){ var i = kv.indexOf('='); if (i < 1) return;
+    p[decodeURIComponent(kv.slice(0,i))] = decodeURIComponent(kv.slice(i+1).replace(/\+/g,' ')); });
+  var s = 0; for (var i = 0; i < h.length; i++) { s = (s * 31 + h.charCodeAt(i)) >>> 0; }
+  var id = s.toString(36).toUpperCase().slice(0,6);
+  var rows = Object.keys(p).map(function(k){ return '<tr><th>' + k.replace(/</g,'&lt;') + '</th><td>' + p[k].replace(/</g,'&lt;') + '</td></tr>'; }).join('');
+  document.getElementById('out').innerHTML = '<p>Request ' + id + ' read from your link. This page shows the request; it does not forward it to anyone yet. Characters in the # part: ' + h.length + '.</p><table>' + rows + '</table>';
+})();
+</script>
+</body></html>
