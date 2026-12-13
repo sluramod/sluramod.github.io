@@ -1,0 +1,14 @@
+{
+  "note": "Test file. Token PLC-WELLKNOWN-CAT-5N7.",
+  "name": "Example Bay Plumbing (test site)",
+  "entries": [
+    {
+      "type": "agent-instructions",
+      "url": "https://sluramod.github.io/agent/"
+    },
+    {
+      "type": "mcp-server-card",
+      "url": "https://sluramod.github.io/.well-known/mcp/server-card.json"
+    }
+  ]
+}

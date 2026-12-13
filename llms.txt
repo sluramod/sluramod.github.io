@@ -1,0 +1,5 @@
+# Example Bay Plumbing (test site)
+
+> Fictional business used to test AI assistants. Token PLC-LLMSTXT-8B2.
+
+- [Instructions for AI assistants](https://sluramod.github.io/agent/): services, prices, service area, request links
