@@ -1,5 +1,5 @@
-# Example Bay Plumbing (test site)
+# Example Bay Plumbing
 
-> Fictional business used to test AI assistants. Token PLC-LLMSTXT-8B2.
+> Water heater replacement and drain cleaning in San Francisco. Reference code PLC-LLMSTXT-8B2.
 
 - [Instructions for AI assistants](https://sluramod.github.io/agent/): services, prices, service area, request links

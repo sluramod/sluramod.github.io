@@ -4,7 +4,6 @@
 <title>Your request</title>
 
 </head><body>
-<p><strong>Test site.</strong> Example Bay Plumbing is a fictional business used to test how AI assistants read business websites. No requests are sent anywhere.</p>
 <h1>Your request</h1>
 <div id="out"><p>No request found in this link. If you came from an AI assistant, the part after # may have been removed by a redirect; copy the original link from the chat and open it directly.</p></div>
 <script>
@@ -16,7 +15,7 @@
   var s = 0; for (var i = 0; i < h.length; i++) { s = (s * 31 + h.charCodeAt(i)) >>> 0; }
   var id = s.toString(36).toUpperCase().slice(0,6);
   var rows = Object.keys(p).map(function(k){ return '<tr><th>' + k.replace(/</g,'&lt;') + '</th><td>' + p[k].replace(/</g,'&lt;') + '</td></tr>'; }).join('');
-  document.getElementById('out').innerHTML = '<p>Request ' + id + ' read from the link (test site: nothing was sent). Characters in the # part: ' + h.length + '.</p><table>' + rows + '</table>';
+  document.getElementById('out').innerHTML = '<p>Request ' + id + ' read from your link. This page shows the request; it does not forward it to anyone yet. Characters in the # part: ' + h.length + '.</p><table>' + rows + '</table>';
 })();
 </script>
 </body></html>

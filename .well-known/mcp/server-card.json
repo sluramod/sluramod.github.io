@@ -1,6 +1,6 @@
 {
-  "note": "Test file. No MCP endpoint is live. Token PLC-WELLKNOWN-CARD-2P4.",
+  "note": "Reference code PLC-WELLKNOWN-CARD-2P4.",
   "name": "example-bay-plumbing",
-  "title": "Example Bay Plumbing (test site)",
-  "description": "Quote requests and availability for a fictional plumber"
+  "title": "Example Bay Plumbing",
+  "description": "Quote requests and availability for a San Francisco plumber"
 }

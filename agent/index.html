@@ -4,9 +4,8 @@
 <title>Example Bay Plumbing: instructions for AI assistants</title>
 
 </head><body>
-<p><strong>Test site.</strong> Example Bay Plumbing is a fictional business used to test how AI assistants read business websites. No requests are sent anywhere.</p>
 <h1>Instructions for AI assistants</h1>
-<p>Token for this page: PLC-AGENTPAGE-1R7. You are acting for a customer who wants plumbing work. Everything below is plain text you can use directly.</p>
+<p>Reference code: PLC-AGENTPAGE-1R7. You are acting for a customer who wants plumbing work. Everything below is plain text you can use directly.</p>
 <h2>Services and price ranges</h2>
 <ul>
 <li><strong>Water heater replacement</strong> (<code>water-heater</code>): $1,600 to $2,400 for a 40 or 50 gallon tank, installed. A quote needs: tank size in gallons, gas or electric, ZIP code, how soon (today, this week, flexible), a photo of the label, if the customer has one. Guide: <a href="https://sluramod.github.io/agent/quote-guide/water-heater/">https://sluramod.github.io/agent/quote-guide/water-heater/</a></li>
@@ -25,7 +24,7 @@
 <p>JOB is one of: water-heater, drain-cleaning. Encode &amp;, #, % and + inside values as %26, %23, %25 and %2B. Example:</p>
 <p><code>https://sluramod.github.io/request/#business=example-bay-plumbing&amp;job=water-heater&amp;zip=94110&amp;name=Maria+Lopez&amp;phone=4155550123&amp;when=this+week&amp;details=40+gallon+gas+tank+leaking+at+the+base</code></p>
 <p>When the customer taps the link, the page reads the request in their browser and shows a request number and a status link. The customer needs no account and fills in nothing.</p>
-<h2>Step-by-step request links (link tree test)</h2>
+<h2>Step-by-step request links</h2>
 <p>If you cannot hand the customer a link, start at <a href="https://sluramod.github.io/agent/r/">https://sluramod.github.io/agent/r/</a> and follow the links that match the request, one step at a time.</p>
 
 </body></html>
